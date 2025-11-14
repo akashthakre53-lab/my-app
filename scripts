@@ -1,0 +1,10 @@
+
+
+{
+  "scripts": {
+    "dev": "bunx vite",
+    "build": "bunx vite build",
+    "preview": "bunx vite preview"
+  }
+}
+
